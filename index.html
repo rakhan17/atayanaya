@@ -13,36 +13,34 @@
 .hero{min-height:590px;display:grid;place-items:center;text-align:center;position:relative;padding:100px 20px 105px;overflow:hidden}.hero-inner{position:relative;z-index:2;animation:appear .9s ease both}.eyebrow{font-size:9px;font-weight:600;letter-spacing:2.8px;text-transform:uppercase;color:var(--rose)}h1{font:400 clamp(66px,10vw,120px)/.96 "Playfair Display",serif;letter-spacing:-4px;margin:26px 0 22px}h1 em{font-weight:400;color:var(--rose)}.subtitle{font:italic 18px "Playfair Display",serif;color:var(--muted);margin:0}.hero-meta{margin:35px auto 0;display:flex;align-items:center;justify-content:center;gap:13px;font-size:9px;letter-spacing:1.7px;text-transform:uppercase;color:#9c8985}.hero-meta:before,.hero-meta:after{content:"";width:28px;height:1px;background:#d9c4bf}
 .bow{position:absolute;width:76px;height:56px;opacity:.8;filter:drop-shadow(0 5px 7px #9d64731a);animation:bowFloat 6s ease-in-out infinite}.bow:before,.bow:after{content:"";position:absolute;top:4px;width:36px;height:30px;background:linear-gradient(145deg,#f1cbd2,#d990a1);border:1px solid #d38b9a;border-radius:80% 15% 70% 20%}.bow:before{left:2px;transform:rotate(25deg)}.bow:after{right:2px;transform:scaleX(-1) rotate(25deg)}.bow i{position:absolute;z-index:2;left:30px;top:20px;width:16px;height:16px;border-radius:50%;background:#c9798d;border:2px solid #f4d5db}.bow i:before,.bow i:after{content:"";position:absolute;top:8px;width:11px;height:27px;background:linear-gradient(#e9b7c1,#ce8799);border-radius:4px 4px 12px 12px}.bow i:before{left:-7px;transform:rotate(15deg)}.bow i:after{right:-7px;transform:rotate(-15deg)}.bow-a{left:14%;top:22%;transform:rotate(-17deg) scale(1.05)}.bow-b{right:14%;bottom:20%;transform:rotate(16deg) scale(.82);animation-delay:-2s}.bow-c{right:25%;top:17%;transform:rotate(-8deg) scale(.48);animation-delay:-3s}.scroll{position:absolute;bottom:27px;left:50%;transform:translateX(-50%);font-size:8px;letter-spacing:2px;text-transform:uppercase;color:#a99791}.scroll:after{content:"";display:block;width:1px;height:25px;background:#d9c4bf;margin:10px auto 0}
 
-/* Little pink music corner */
+/* Refined music player */
 .music-section{padding:8px 22px 72px;display:flex;justify-content:center}
-.music-card{position:relative;width:min(100%,690px);padding:24px 26px 22px;background:linear-gradient(135deg,#f8e4e7,#f3d5dc 58%,#f8e9e8);border:1px solid #e9c5cd;border-radius:23px;box-shadow:0 14px 36px #80515a12;overflow:visible}
-.music-top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:14px}
-.music-kicker{font-size:8px;letter-spacing:2px;text-transform:uppercase;color:#a46e7a;font-weight:600}
-.music-title{font:italic 25px "Playfair Display",serif;color:#593e45;margin-top:4px}
-.music-sub{font-size:9px;color:#9d7b80;margin-top:4px;letter-spacing:.3px}
-.music-bow{position:absolute;right:25px;top:-18px;transform:scale(.68) rotate(8deg);z-index:2}
-.music-bear{position:absolute;width:61px;height:59px;right:25px;top:57px;border-radius:48% 48% 44% 44%;background:linear-gradient(145deg,#fff7ee,#e8cbbd);box-shadow:inset -5px -5px 0 #d7b7a91c,0 5px 12px #855d5514;transform:rotate(8deg)}
-.music-bear:before,.music-bear:after{content:"";position:absolute;width:22px;height:22px;top:-8px;border-radius:50%;background:#e9cdbf;border:4px solid #f8e4dc}
-.music-bear:before{left:-3px}.music-bear:after{right:-3px}
-.bear-face{position:absolute;left:0;right:0;top:22px;text-align:center;font-size:15px;color:#785b55;letter-spacing:5px;padding-left:5px}
-.bear-face:after{content:"";position:absolute;width:12px;height:8px;border-radius:50%;background:#c88e8d;left:25px;top:13px}
-.music-embed{position:relative;z-index:1;border-radius:13px;overflow:hidden;background:#fff;box-shadow:0 4px 13px #865b6410}
-.music-embed iframe{display:block;width:100%;height:152px;border:0}
-.music-controls{padding:14px 15px 12px;background:#fff8f7;border:1px solid #efd5da;border-radius:0 0 13px 13px;margin-top:-1px}
-.music-control-row{display:flex;align-items:center;gap:12px}
-.music-play{width:42px;height:42px;flex:0 0 42px;border:0;border-radius:50%;background:#c77f91;color:white;display:grid;place-items:center;font-size:16px;cursor:pointer;box-shadow:0 4px 10px #b9798530;transition:transform .2s,background .2s}
-.music-play:hover{transform:scale(1.06);background:#ad687b}
+.music-card{position:relative;width:min(100%,720px);padding:20px;background:#fffdfb;border:1px solid #eadedb;border-radius:22px;box-shadow:0 16px 42px #60444a0d;overflow:hidden}
+.music-card:before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,#dba7b2,#f0d5d8,#dba7b2)}
+.music-layout{display:grid;grid-template-columns:156px minmax(0,1fr);gap:22px;align-items:center}
+.music-art{width:156px;aspect-ratio:1;object-fit:cover;display:block;border-radius:15px;box-shadow:0 8px 20px #65424a1c}
+.music-info{min-width:0;padding:4px 4px 0 0}
+.music-kicker{font-size:8px;letter-spacing:2px;text-transform:uppercase;color:#b17d87;font-weight:600}
+.music-title{font:500 clamp(24px,4vw,31px)/1.12 "Playfair Display",serif;color:#46383a;margin:9px 0 5px}
+.music-artist{font-size:11px;color:#8e7779}
+.music-note{font:italic 13px "Playfair Display",serif;color:#b18b90;margin-top:15px}
+.music-controls{margin-top:19px;padding:15px 16px 12px;background:#fcf5f4;border:1px solid #f0e3e1;border-radius:14px}
+.music-control-row{display:flex;align-items:center;gap:13px}
+.music-play{width:42px;height:42px;flex:0 0 42px;border:0;border-radius:50%;background:#bd7f8d;color:white;display:grid;place-items:center;font-size:15px;cursor:pointer;box-shadow:0 4px 10px #b9798528;transition:transform .2s,background .2s}
+.music-play:hover{transform:scale(1.05);background:#a96879}
 .music-play:disabled{opacity:.45;cursor:wait}
 .music-trackline{min-width:0;flex:1}
-.music-times{display:flex;justify-content:space-between;color:#a5838a;font-size:9px;font-variant-numeric:tabular-nums;margin-top:7px}
-.music-progress{width:100%;height:4px;display:block;appearance:none;border-radius:99px;background:#ead2d7;cursor:pointer;accent-color:#b97985}
+.music-progress{width:100%;height:4px;display:block;appearance:none;border-radius:99px;background:#e8d5d6;cursor:pointer;accent-color:#b97985}
 .music-progress::-webkit-slider-thumb{appearance:none;width:11px;height:11px;border-radius:50%;background:#b97985;border:2px solid #fff;box-shadow:0 1px 4px #80515a40}
 .music-progress::-moz-range-thumb{width:9px;height:9px;border-radius:50%;background:#b97985;border:2px solid #fff}
-.music-state{font-size:8px;letter-spacing:1px;text-transform:uppercase;color:#a27d85;margin-top:9px}
-.music-spotify{font-size:9px;color:#a27680;text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
-.music-foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;color:#a27680;font-size:8px;letter-spacing:1.4px;text-transform:uppercase}
-.music-foot span:last-child{font-size:13px;letter-spacing:0;color:#b97985}
-@media(max-width:650px){.music-section{padding:0 15px 54px}.music-card{padding:21px 15px 16px;border-radius:18px}.music-title{font-size:22px}.music-bear{right:15px;top:58px;transform:scale(.78) rotate(8deg);transform-origin:top right}.music-bow{right:13px;transform:scale(.58) rotate(8deg)}.music-embed iframe{height:152px}.music-foot{font-size:7px}}
+.music-times{display:flex;justify-content:space-between;color:#a58a8c;font-size:9px;font-variant-numeric:tabular-nums;margin-top:8px}
+.music-volume{width:76px;display:flex;align-items:center;gap:7px;color:#a9878d}
+.music-volume input{width:54px;height:3px;accent-color:#b97985}
+.music-state{font-size:8px;letter-spacing:1.2px;text-transform:uppercase;color:#a58a8c;margin-top:11px}
+.music-foot{display:flex;justify-content:space-between;align-items:center;margin-top:14px;color:#a58a8c;font-size:8px;letter-spacing:1.4px;text-transform:uppercase}
+.music-foot span:last-child{font-size:13px;letter-spacing:0;color:#bd7f8d}
+#youtube-player{position:absolute;width:200px;height:200px;left:-220px;top:0;opacity:.001;pointer-events:none}
+@media(max-width:560px){.music-section{padding:0 15px 54px}.music-card{padding:14px;border-radius:18px}.music-layout{grid-template-columns:104px minmax(0,1fr);gap:14px}.music-art{width:104px;border-radius:12px}.music-title{font-size:22px;margin-top:7px}.music-note{font-size:11px;margin-top:10px}.music-controls{padding:12px 11px 10px;margin-top:15px}.music-control-row{gap:9px}.music-play{width:38px;height:38px;flex-basis:38px}.music-volume{width:58px;gap:4px}.music-volume input{width:39px}.music-foot{font-size:7px}}
 
 .gallery-section{max-width:1320px;margin:auto;padding:78px clamp(22px,7vw,104px) 112px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;padding-bottom:24px;border-bottom:1px solid var(--line);margin-bottom:30px}.section-head h2{font:400 clamp(36px,5vw,54px)/1.05 "Playfair Display",serif;letter-spacing:-1.5px;margin:10px 0 0}.section-head h2 em{color:var(--rose)}.section-head p{font-size:10px;color:var(--muted);letter-spacing:1px;margin:0 0 5px}.gallery{columns:3 230px;column-gap:20px}.photo{display:block;break-inside:avoid;width:100%;margin:0 0 20px;padding:8px 8px 13px;background:var(--paper);border:1px solid #eee5df;box-shadow:0 4px 16px #47352b08;cursor:zoom-in;opacity:0;animation:photoIn .65s ease forwards;transition:transform .3s ease,box-shadow .3s ease}.photo:hover{transform:translateY(-4px);box-shadow:0 12px 25px #47352b14}.photo img{display:block;width:100%;height:auto;background:#f0e8e3}.photo figcaption{display:flex;justify-content:space-between;align-items:center;padding:11px 3px 0;color:#9b8983;font:italic 13px "Playfair Display",serif}.photo figcaption b{font:500 8px "DM Sans",sans-serif;letter-spacing:1.2px;text-transform:uppercase}.photo figcaption span{color:var(--rose)}.photo:after{content:"";position:absolute;right:16px;top:-7px;width:39px;height:15px;background:#e7bbc2b8;transform:rotate(7deg);clip-path:polygon(0 0,100% 0,100% 100%,50% 76%,0 100%)}
 .loading,.empty{padding:65px 20px;text-align:center;color:var(--muted);font:italic 18px "Playfair Display",serif}.empty{border:1px dashed #dfd0ca;background:#fffdfa}
@@ -60,22 +58,28 @@
 
 <section class="music-section" aria-label="Our song">
   <div class="music-card">
-    <div class="bow music-bow"><i></i></div>
-    <div class="music-bear" aria-hidden="true"><div class="bear-face">• •</div></div>
-    <div class="music-top"><div><div class="music-kicker">a song for us · 001</div><div class="music-title">our little soundtrack</div><div class="music-sub">a little closer, a little more us.</div></div></div>
-    <div class="music-embed" id="spotify-player"></div>
+    <div class="music-layout">
+      <img class="music-art" src="https://raw.githubusercontent.com/rakhan17/atayanaya/main/album/Beruang%20Teddy%20Memeluk%20Hati%20Merah%20Muda.png" alt="A teddy bear holding a pink heart pillow">
+      <div class="music-info">
+        <div class="music-kicker">our song · 001</div>
+        <div class="music-title">Closer</div>
+        <div class="music-artist">The Chainsmokers, Halsey</div>
+        <div class="music-note">a little closer, a little more us. ♡</div>
+      </div>
+    </div>
     <div class="music-controls">
       <div class="music-control-row">
         <button class="music-play" id="music-toggle" type="button" aria-label="Play Closer" disabled>▶</button>
         <div class="music-trackline">
           <input class="music-progress" id="music-progress" type="range" min="0" max="1000" value="0" aria-label="Seek through Closer" disabled>
-          <div class="music-times"><span id="music-current">0:00</span><span id="music-duration">4:05</span></div>
+          <div class="music-times"><span id="music-current">0:00</span><span id="music-duration">0:00</span></div>
         </div>
-        <a class="music-spotify" href="https://open.spotify.com/track/7crMiinWx373rNBZBaVske" target="_blank" rel="noopener">Spotify ↗</a>
+        <label class="music-volume" aria-label="Volume"><span>♪</span><input id="music-volume" type="range" min="0" max="100" value="75"></label>
       </div>
-      <div class="music-state" id="music-state" aria-live="polite">connecting to spotify…</div>
+      <div class="music-state" id="music-state" aria-live="polite">connecting to music…</div>
     </div>
-    <div class="music-foot"><span>the chainsmokers · halsey</span><span>♡</span></div>
+    <div class="music-foot"><span>the chainsmokers · halsey</span><span>made with love ♡</span></div>
+    <div id="youtube-player" aria-hidden="true"></div>
   </div>
 </section>
 <section class="gallery-section" id="memories"><div class="section-head"><div><div class="eyebrow">the scrapbook · 001</div><h2>Kept close, <em>always.</em></h2></div><p id="count">loading memories</p></div><div class="loading" id="status">Opening our little archive… ♡</div><div class="gallery" id="gallery"></div></section>
@@ -95,31 +99,20 @@ load();
 
 <script>
 (function(){
-  const trackUrl="https://open.spotify.com/embed/track/7crMiinWx373rNBZBaVske?utm_source=generator&theme=1";
-  const toggle=document.getElementById("music-toggle"),progress=document.getElementById("music-progress");
+  const videoId="0zGcUoRlhmw";
+  const toggle=document.getElementById("music-toggle"),progress=document.getElementById("music-progress"),volume=document.getElementById("music-volume");
   const current=document.getElementById("music-current"),duration=document.getElementById("music-duration"),state=document.getElementById("music-state");
-  let controller=null,trackDuration=245,paused=true,seeking=false;
-  const fmt=ms=>{const s=Math.floor((ms||0)/1000);return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
-  function setState(playing,buffering){paused=!playing;toggle.textContent=buffering?"…":(playing?"Ⅱ":"▶");toggle.setAttribute("aria-label",playing?"Pause Closer":"Play Closer");state.textContent=buffering?"buffering…":(playing?"now playing · closer":"ready when you are ♡");}
-  window.onSpotifyIframeApiReady=function(api){
-    const mount=document.getElementById("spotify-player");
-    api.createController(mount,{width:"100%",height:"152",url:trackUrl},function(embed){
-      controller=embed;
-      toggle.disabled=false;progress.disabled=false;state.textContent="ready to play · press the pink button";
-      embed.addListener("ready",function(){toggle.disabled=false;});
-      embed.addListener("playback_update",function(e){
-        const d=e.data||{};trackDuration=d.duration||trackDuration;
-        duration.textContent=fmt(trackDuration);
-        if(!seeking){progress.value=trackDuration?Math.round((d.position||0)/trackDuration*1000):0;current.textContent=fmt(d.position||0);}
-        setState(!d.isPaused,d.isBuffering);
-      });
-      embed.addListener("playback_started",function(){setState(true,false);});
-    });
-  };
-  toggle.addEventListener("click",function(){if(!controller)return;toggle.disabled=true;try{controller.togglePlay();setTimeout(()=>{toggle.disabled=false;},350)}catch(e){toggle.disabled=false;state.textContent="open spotify to start playback";}});
-  progress.addEventListener("input",function(){seeking=true;current.textContent=fmt(Number(progress.value)/1000*trackDuration)});
-  progress.addEventListener("change",function(){if(controller&&trackDuration){controller.seek(Math.round(Number(progress.value)/1000*trackDuration/1000));}seeking=false;});
-  const api=document.createElement("script");api.src="https://open.spotify.com/embed/iframe-api/v1";api.async=true;document.head.appendChild(api);
+  let player=null,ready=false,seeking=false,playing=false;
+  const fmt=s=>{s=Math.max(0,Math.floor(s||0));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
+  function update(){if(!ready||!player)return;const total=player.getDuration()||0,now=player.getCurrentTime()||0;if(total){duration.textContent=fmt(total);if(!seeking){progress.value=Math.round(now/total*1000);current.textContent=fmt(now)}}}
+  function setState(code){playing=code===1;toggle.textContent=playing?"Ⅱ":"▶";toggle.setAttribute("aria-label",playing?"Pause Closer":"Play Closer");if(code===1)state.textContent="now playing · closer";else if(code===3)state.textContent="loading the soundtrack…";else if(code===0)state.textContent="song finished · play again ♡";else if(code===2)state.textContent="paused · whenever you're ready";else state.textContent="ready when you are ♡"}
+  window.onYouTubeIframeAPIReady=function(){player=new YT.Player("youtube-player",{width:"200",height:"200",videoId,playerVars:{playsinline:1,controls:0,disablekb:1,rel:0,modestbranding:1,iv_load_policy:3},events:{onReady:function(){ready=true;toggle.disabled=false;progress.disabled=false;player.setVolume(Number(volume.value));duration.textContent=fmt(player.getDuration());state.textContent="ready when you are ♡"},onStateChange:function(e){setState(e.data);update()},onError:function(){state.textContent="music unavailable · open the official video";toggle.disabled=true}}})};
+  toggle.addEventListener("click",function(){if(!ready)return;if(playing)player.pauseVideo();else player.playVideo()});
+  progress.addEventListener("input",function(){seeking=true;const total=player&&player.getDuration?player.getDuration():0;current.textContent=fmt(Number(progress.value)/1000*total)});
+  progress.addEventListener("change",function(){if(ready)player.seekTo(Number(progress.value)/1000*(player.getDuration()||0),true);seeking=false});
+  volume.addEventListener("input",function(){if(ready)player.setVolume(Number(volume.value))});
+  const api=document.createElement("script");api.src="https://www.youtube.com/iframe_api";api.async=true;document.head.appendChild(api);
+  window.setInterval(update,500);
 })();
 </script>
 
