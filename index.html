@@ -12,6 +12,26 @@
 .topbar{height:72px;padding:0 clamp(22px,7vw,104px);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#faf6f2ed;position:sticky;top:0;z-index:5;backdrop-filter:blur(14px)}.brand{font:500 23px "Playfair Display",serif;letter-spacing:-.5px}.brand span{color:var(--rose)}.nav{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}.nav:hover{color:var(--rose)}
 .hero{min-height:590px;display:grid;place-items:center;text-align:center;position:relative;padding:100px 20px 105px;overflow:hidden}.hero-inner{position:relative;z-index:2;animation:appear .9s ease both}.eyebrow{font-size:9px;font-weight:600;letter-spacing:2.8px;text-transform:uppercase;color:var(--rose)}h1{font:400 clamp(66px,10vw,120px)/.96 "Playfair Display",serif;letter-spacing:-4px;margin:26px 0 22px}h1 em{font-weight:400;color:var(--rose)}.subtitle{font:italic 18px "Playfair Display",serif;color:var(--muted);margin:0}.hero-meta{margin:35px auto 0;display:flex;align-items:center;justify-content:center;gap:13px;font-size:9px;letter-spacing:1.7px;text-transform:uppercase;color:#9c8985}.hero-meta:before,.hero-meta:after{content:"";width:28px;height:1px;background:#d9c4bf}
 .bow{position:absolute;width:76px;height:56px;opacity:.8;filter:drop-shadow(0 5px 7px #9d64731a);animation:bowFloat 6s ease-in-out infinite}.bow:before,.bow:after{content:"";position:absolute;top:4px;width:36px;height:30px;background:linear-gradient(145deg,#f1cbd2,#d990a1);border:1px solid #d38b9a;border-radius:80% 15% 70% 20%}.bow:before{left:2px;transform:rotate(25deg)}.bow:after{right:2px;transform:scaleX(-1) rotate(25deg)}.bow i{position:absolute;z-index:2;left:30px;top:20px;width:16px;height:16px;border-radius:50%;background:#c9798d;border:2px solid #f4d5db}.bow i:before,.bow i:after{content:"";position:absolute;top:8px;width:11px;height:27px;background:linear-gradient(#e9b7c1,#ce8799);border-radius:4px 4px 12px 12px}.bow i:before{left:-7px;transform:rotate(15deg)}.bow i:after{right:-7px;transform:rotate(-15deg)}.bow-a{left:14%;top:22%;transform:rotate(-17deg) scale(1.05)}.bow-b{right:14%;bottom:20%;transform:rotate(16deg) scale(.82);animation-delay:-2s}.bow-c{right:25%;top:17%;transform:rotate(-8deg) scale(.48);animation-delay:-3s}.scroll{position:absolute;bottom:27px;left:50%;transform:translateX(-50%);font-size:8px;letter-spacing:2px;text-transform:uppercase;color:#a99791}.scroll:after{content:"";display:block;width:1px;height:25px;background:#d9c4bf;margin:10px auto 0}
+
+/* Little pink music corner */
+.music-section{padding:8px 22px 72px;display:flex;justify-content:center}
+.music-card{position:relative;width:min(100%,690px);padding:24px 26px 22px;background:linear-gradient(135deg,#f8e4e7,#f3d5dc 58%,#f8e9e8);border:1px solid #e9c5cd;border-radius:23px;box-shadow:0 14px 36px #80515a12;overflow:visible}
+.music-top{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:14px}
+.music-kicker{font-size:8px;letter-spacing:2px;text-transform:uppercase;color:#a46e7a;font-weight:600}
+.music-title{font:italic 25px "Playfair Display",serif;color:#593e45;margin-top:4px}
+.music-sub{font-size:9px;color:#9d7b80;margin-top:4px;letter-spacing:.3px}
+.music-bow{position:absolute;right:25px;top:-18px;transform:scale(.68) rotate(8deg);z-index:2}
+.music-bear{position:absolute;width:61px;height:59px;right:25px;top:57px;border-radius:48% 48% 44% 44%;background:linear-gradient(145deg,#fff7ee,#e8cbbd);box-shadow:inset -5px -5px 0 #d7b7a91c,0 5px 12px #855d5514;transform:rotate(8deg)}
+.music-bear:before,.music-bear:after{content:"";position:absolute;width:22px;height:22px;top:-8px;border-radius:50%;background:#e9cdbf;border:4px solid #f8e4dc}
+.music-bear:before{left:-3px}.music-bear:after{right:-3px}
+.bear-face{position:absolute;left:0;right:0;top:22px;text-align:center;font-size:15px;color:#785b55;letter-spacing:5px;padding-left:5px}
+.bear-face:after{content:"";position:absolute;width:12px;height:8px;border-radius:50%;background:#c88e8d;left:25px;top:13px}
+.music-embed{position:relative;z-index:1;border-radius:13px;overflow:hidden;background:#fff;box-shadow:0 4px 13px #865b6410}
+.music-embed iframe{display:block;width:100%;height:152px;border:0}
+.music-foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;color:#a27680;font-size:8px;letter-spacing:1.4px;text-transform:uppercase}
+.music-foot span:last-child{font-size:13px;letter-spacing:0;color:#b97985}
+@media(max-width:650px){.music-section{padding:0 15px 54px}.music-card{padding:21px 15px 16px;border-radius:18px}.music-title{font-size:22px}.music-bear{right:15px;top:58px;transform:scale(.78) rotate(8deg);transform-origin:top right}.music-bow{right:13px;transform:scale(.58) rotate(8deg)}.music-embed iframe{height:152px}.music-foot{font-size:7px}}
+
 .gallery-section{max-width:1320px;margin:auto;padding:78px clamp(22px,7vw,104px) 112px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;padding-bottom:24px;border-bottom:1px solid var(--line);margin-bottom:30px}.section-head h2{font:400 clamp(36px,5vw,54px)/1.05 "Playfair Display",serif;letter-spacing:-1.5px;margin:10px 0 0}.section-head h2 em{color:var(--rose)}.section-head p{font-size:10px;color:var(--muted);letter-spacing:1px;margin:0 0 5px}.gallery{columns:3 230px;column-gap:20px}.photo{display:block;break-inside:avoid;width:100%;margin:0 0 20px;padding:8px 8px 13px;background:var(--paper);border:1px solid #eee5df;box-shadow:0 4px 16px #47352b08;cursor:zoom-in;opacity:0;animation:photoIn .65s ease forwards;transition:transform .3s ease,box-shadow .3s ease}.photo:hover{transform:translateY(-4px);box-shadow:0 12px 25px #47352b14}.photo img{display:block;width:100%;height:auto;background:#f0e8e3}.photo figcaption{display:flex;justify-content:space-between;align-items:center;padding:11px 3px 0;color:#9b8983;font:italic 13px "Playfair Display",serif}.photo figcaption b{font:500 8px "DM Sans",sans-serif;letter-spacing:1.2px;text-transform:uppercase}.photo figcaption span{color:var(--rose)}.photo:after{content:"";position:absolute;right:16px;top:-7px;width:39px;height:15px;background:#e7bbc2b8;transform:rotate(7deg);clip-path:polygon(0 0,100% 0,100% 100%,50% 76%,0 100%)}
 .loading,.empty{padding:65px 20px;text-align:center;color:var(--muted);font:italic 18px "Playfair Display",serif}.empty{border:1px dashed #dfd0ca;background:#fffdfa}
 .footer{border-top:1px solid var(--line);text-align:center;padding:54px 20px 48px;background:#f6f0eb}.footer .bow{position:relative;display:block;margin:0 auto 16px;transform:scale(.65)}.sign{font:italic 25px "Playfair Display",serif}.footer p{font-size:8px;letter-spacing:1.7px;text-transform:uppercase;color:var(--muted);margin:13px 0 0}
@@ -25,6 +45,18 @@
 <header class="topbar"><a class="brand" href="#">ata<span>ya</span>naya <span>♡</span></a><a class="nav" href="#memories">the memory archive ↘</a></header>
 <main>
 <section class="hero"><div class="bow bow-a"><i></i></div><div class="bow bow-b"><i></i></div><div class="bow bow-c"><i></i></div><div class="hero-inner"><div class="eyebrow">a collection of little moments</div><h1>Ataya <em>&</em><br>Anaya</h1><p class="subtitle">Somewhere between ordinary days and forever.</p><div class="hero-meta">our little corner of the world</div></div><div class="scroll">scroll to remember</div></section>
+
+<section class="music-section" aria-label="Our song">
+  <div class="music-card">
+    <div class="bow music-bow"><i></i></div>
+    <div class="music-bear" aria-hidden="true"><div class="bear-face">• •</div></div>
+    <div class="music-top"><div><div class="music-kicker">a song for us · 001</div><div class="music-title">our little soundtrack</div><div class="music-sub">a little closer, a little more us.</div></div></div>
+    <div class="music-embed">
+      <iframe title="Closer by The Chainsmokers and Halsey on Spotify" src="https://open.spotify.com/embed/track/7crMiinWx373rNBZBaVske?utm_source=generator&theme=1" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <div class="music-foot"><span>the chainsmokers · halsey</span><span>♡</span></div>
+  </div>
+</section>
 <section class="gallery-section" id="memories"><div class="section-head"><div><div class="eyebrow">the scrapbook · 001</div><h2>Kept close, <em>always.</em></h2></div><p id="count">loading memories</p></div><div class="loading" id="status">Opening our little archive… ♡</div><div class="gallery" id="gallery"></div></section>
 </main>
 <footer class="footer"><div class="bow"><i></i></div><div class="sign">a little piece of us <span style="color:var(--rose)">♡</span></div><p>Ataya & Anaya · made of moments</p></footer>
